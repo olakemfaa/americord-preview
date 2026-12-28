@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>Americord: Born at 98.6°. Kept at −321°.</title>
+<meta name="description" content="Design preview by icL Digital Services. Not Americord's live website.">
+<meta name="theme-color" content="#FFD6CA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='8' cy='24' r='6' fill='%23F0533F'/%3E%3Cpath d='M14 8 24 23' stroke='%23A1D0D9' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='14' cy='8' r='6' fill='%23A1D0D9'/%3E%3Ccircle cx='24' cy='23' r='6' fill='%23A1D0D9'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap">
+<link rel="stylesheet" href="styles.css"><script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<canvas id="cells" aria-hidden="true"></canvas>
+<p class="ribbon">Design preview by icL Digital Services. Not Americord’s live website. Nothing you enter is sent.</p>
+<header class="top" id="top">
+  <a class="logo" href="#home" aria-label="Americord home"><img class="l1" src="img/logo.svg" alt="Americord" width="164" height="40"><img class="l2" src="img/logo-light.svg" alt="" width="164" height="40"></a>
+  <button id="menuBtn" class="burger" aria-expanded="false" aria-controls="menu"><span></span><span></span><b>Menu</b></button>
+  <nav id="menu" aria-label="Main">
+    <div class="drop"><button aria-expanded="false">What you can keep</button><div class="sub">
+      <a href="#cord-blood"><b>Cord blood</b><i>In use today</i></a><a href="#cord-tissue"><b>Cord tissue</b><i>In clinical trials</i></a><a href="#placental-tissue"><b>Placental tissue</b><i>In surgical use and trials</i></a><a href="#exosomes"><b>Exosomes</b><i>Early research</i></a></div></div>
+    <a href="#how-it-works">How it works</a><a href="#pricing">Plans &amp; pricing</a><a href="#treatments">Treatments</a>
+    <div class="drop"><button aria-expanded="false">About</button><div class="sub">
+      <a href="#why-americord"><b>Why Americord</b><i>Guarantee and comparison</i></a><a href="#lab-and-team"><b>Our lab and team</b><i>Somerset, New Jersey</i></a><a href="#americord-cares"><b>Americord Cares</b><i>Free banking for families in need</i></a><a href="#donate"><b>Donate</b><i>Give cord blood or placenta</i></a><a href="#contact"><b>Contact</b><i>Talk to a person</i></a></div></div>
+    <a href="#questions">Questions</a>
+    <a class="tel" href="tel:+18665036005">(866) 503-6005</a><a class="btn" href="#enroll">Enroll</a>
+  </nav>
+</header>
+
+<aside id="hud" aria-hidden="true"><button id="unit" tabindex="-1" title="Switch between Fahrenheit and Celsius"><b id="deg">98.6</b><span id="degU">°F</span></button><div class="tube"><i id="merc"></i></div><p id="hudT">Body heat</p></aside>
+
+<div id="content">
+<main id="home">
+  <section class="stage hero" data-ch="hero">
+    <div class="copy">
+      <h1><span class="hot">Born at <span data-f="98.6°" data-c="37°">98.6°</span>.</span> <span class="ice">Kept at <span data-f="−321°" data-c="−196°">−321°</span>.</span></h1>
+      <p class="lead">The cord that fed your baby for nine months is rich in stem cells, and there’s one day to save them. Americord collects them after birth and keeps them frozen for your family, for up to 78 years.</p>
+      <p class="acts"><a class="btn big" href="#pricing">See plans and prices</a><a class="btn big line" href="#guide">Get the free guide</a></p>
+      <p class="trust"><span>AABB accredited</span><span>FDA registered</span><span>Our own New Jersey lab</span><span>Founded in 2008</span></p>
+    </div>
+    <form class="yours" id="yours" autocomplete="off"><p>We’re due <label><span class="vh">Due date</span><input type="date" id="due"></label> and we call the baby <label><span class="vh">Baby’s name or nickname</span><input type="text" id="kid" maxlength="12" placeholder="a name or nickname"></label></p><button class="btn ink">Show my dates</button></form>
+  </section>
+
+  <section class="stage ch left" data-ch="cord"><div class="card"><h2>The first ten minutes</h2><p>Your baby is here, and the cord has done its job. Once it’s clamped and cut, your doctor or midwife collects the blood still inside it.</p><p>It takes 5 to 10 minutes. It’s painless for both of you, and you can still delay clamping.</p></div></section>
+  <section class="stage ch right" data-ch="map"><div class="card"><h2>From your bedside to New Jersey</h2><p>Call us after the birth. A medical courier comes to your hospital room, usually within two hours.</p><p>Your kit waits at room temperature, then travels to our lab in Somerset, where our own team processes it.</p></div></section>
+  <section class="stage ch left" data-ch="blood"><div class="card"><h2>Worked on by hand</h2><p>Among all those red cells are the blood-forming stem cells your family is saving. Our scientists separate them by hand with our CryoMaxx™ process instead of leaving it to a machine.</p><p>Then you get a full lab report and written confirmation that your baby’s cells are safely stored.</p></div></section>
+  <section class="stage ch right" data-ch="bag"><div class="card"><h2>Five chances, from one birth</h2><p>We divide your baby’s cord blood evenly between five sealed compartments. A doctor can use one and leave the other four frozen.</p><p>So one collection could be used for up to five separate treatments.</p></div></section>
+  <section class="stage ch left freeze" data-ch="tank"><div class="card"><h2 id="frzH">Now stop the clock</h2><p id="frzP">Cells age because of chemistry, and chemistry needs warmth. Take the warmth away and watch what happens.</p><button class="hold" id="hold" type="button"><i></i><span>Press and hold to freeze</span></button><button class="thaw" id="thaw" type="button" hidden>Thaw and try again</button></div></section>
+  <section class="stage ch right" data-ch="rings"><div class="card wide"><h2><span id="yr">2027</span></h2><p class="age" id="yrA">Day one</p><p id="yrT"></p><label class="dial"><span class="vh">Years since birth</span><input type="range" id="years" min="0" max="78" value="0" step="1"><span class="ends"><i>Birth</i><i>78 years</i></span></label></div></section>
+
+  <section class="solid keep" id="keep"><div class="wrap"><h2>What you can keep</h2><p class="sub2">The cord and placenta are often thrown away after a birth. The science behind each one is at a different stage, so here’s where each stands today.</p><div class="four" id="four"></div></div></section>
+  <section class="solid dates" id="your-dates"><div class="wrap" id="datesBox"></div></section>
+  <section class="solid plans"><div class="wrap"><h2>What it costs, all of it</h2><p class="sub2">Pick what to keep and for how long. You’ll see every charge and when you’d pay it.</p><div id="plansHome"></div></div></section>
+  <section class="solid eli"><div class="wrap two"><figure class="tall"><img src="img/brothers.jpg" alt="Eli holding his little brother Gus" loading="lazy"></figure><div><h2>Gus was born. Eli got better.</h2><p>Eli was diagnosed with sickle cell disease soon after he was born. Seven years and dozens of ER visits later, his parents banked his baby brother’s cord blood with us, free, through Americord Cares.</p><p>In 2021, Eli had a transplant at Dana-Farber using his brother’s cells. His family says he hasn’t had a hospital visit for it since.</p><blockquote>“I’m so thankful for Americord and that Gus’s cord blood is the reason his brother is so healthy today.”<cite>Nicole, their mother</cite></blockquote><p><a class="more" href="#americord-cares">See if your family qualifies for free banking</a></p><p class="fine">One family’s experience. Results differ, and a doctor decides whether stored cells can be used.</p></div></div></section>
+  <section class="solid voices"><div class="wrap"><h2>Parents who’ve done this</h2><div class="quotes" id="quotes"></div></div></section>
+  <section class="solid nums"><div class="wrap two"><div><h2>If the cells don’t take, we pay up to <em>$110,000</em></h2><p>That’s our Cord Blood Quality Guarantee. If your baby’s cord blood is used in a transplant and fails to engraft, we’ll pay up to $110,000 to find another source of stem cells when a doctor says one is needed. Terms apply.</p><p><a class="more" href="#why-americord">See how we compare</a></p></div><figure><img src="img/tank.jpg" alt="An Americord lab technician lifting a rack from a nitrogen storage tank" loading="lazy"><figcaption>Our storage tanks in New Jersey</figcaption></figure></div></section>
+  <section class="stage last" data-ch="name"><div class="copy mid"><h2 id="lastH">Day one happens once.</h2><p class="lead" id="lastP">It costs $280 to get your kit on its way. You won’t pay for processing or storage until your baby is born.</p><p class="acts"><a class="btn big" href="#enroll">Start enrollment</a><a class="btn big line" href="tel:+18665036005">Call (866) 503-6005</a></p></div></section>
+</main>
+<main id="page" hidden></main>
+</div>
+
+<footer><div class="wrap"><div class="fcols">
+  <div><img src="img/logo-light.svg" alt="Americord" width="164" height="40"><p>68 Veronica Ave<br>Somerset, NJ 08873</p><p><a href="tel:+18665036005">(866) 503-6005</a></p></div>
+  <div><h3>Keep</h3><a href="#cord-blood">Cord blood</a><a href="#cord-tissue">Cord tissue</a><a href="#placental-tissue">Placental tissue</a><a href="#exosomes">Exosomes</a><a href="#pricing">Plans and prices</a></div>
+  <div><h3>Learn</h3><a href="#how-it-works">How it works</a><a href="#treatments">Treatments and trials</a><a href="#questions">Questions</a><a href="#guide">Free guide</a></div>
+  <div><h3>Americord</h3><a href="#why-americord">Why Americord</a><a href="#lab-and-team">Our lab and team</a><a href="#americord-cares">Americord Cares</a><a href="#donate">Donate</a><a href="#contact">Contact</a></div></div>
+  <p class="legal">Preserving stem cells doesn’t guarantee they’ll be suitable for every situation. A physician decides how they’re used. Americord’s activities are limited to collection of umbilical cord tissue from autologous donors. Holding a New York State license for that collection doesn’t indicate approval or endorsement of possible future uses, or of the future suitability of cells derived from cord tissue. Exosomes aren’t FDA-approved for use in treatments or products.</p>
+  <p class="legal">This is a design preview by icL Digital Services, made to show Americord a new direction. It isn’t Americord’s live website, it isn’t medical advice, and nothing you enter is saved or sent. The cells are drawn by your own device as you scroll.</p></div></footer>
+
+<button id="askBtn" class="askBtn" aria-expanded="false" aria-controls="ask">Ask a question</button>
+<section id="ask" hidden aria-label="Ask a question"><header><h2>Ask us anything</h2><button id="askX" aria-label="Close">×</button></header><div id="askLog" role="log" aria-live="polite"></div><form id="askF"><label class="vh" for="askQ">Your question</label><input id="askQ" placeholder="Does it hurt the baby?" autocomplete="off"><button class="btn">Ask</button></form></section>
+<canvas id="frost" aria-hidden="true"></canvas>
+<div id="printCard" aria-hidden="true"></div>
+</body>
+</html>
